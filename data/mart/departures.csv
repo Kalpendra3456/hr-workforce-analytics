@@ -1,0 +1,655 @@
+employee_id,period,yr,kind,reason,notice
+2,2024-07,2024,Resignation,Performance Issues,30
+3,2024-02,2024,Resignation,Personal Reasons,90
+5,2025-02,2025,Termination,Retirement,60
+6,2024-04,2024,Resignation,Better Career Opportunity,60
+15,2024-10,2024,Resignation,Better Career Opportunity,30
+27,2025-05,2025,Resignation,Relocation,60
+28,2024-09,2024,Retirement,Performance Issues,60
+40,2025-03,2025,Retirement,Company Restructuring,15
+44,2025-10,2025,Resignation,Higher Education,30
+49,2024-07,2024,Resignation,Better Career Opportunity,90
+51,2024-03,2024,Resignation,Retirement,0
+58,2024-10,2024,Termination,Performance Issues,90
+65,2025-11,2025,Retirement,Retirement,15
+80,2024-03,2024,Termination,Health Issues,30
+83,2024-04,2024,Retirement,Personal Reasons,30
+84,2025-09,2025,Resignation,Relocation,15
+90,2024-05,2024,Resignation,Health Issues,30
+98,2024-01,2024,Retirement,Retirement,90
+103,2025-02,2025,Resignation,Performance Issues,15
+106,2024-10,2024,Resignation,Performance Issues,90
+119,2024-05,2024,Resignation,Better Career Opportunity,30
+120,2025-08,2025,Resignation,Retirement,60
+126,2025-12,2025,Resignation,Higher Education,90
+128,2024-01,2024,Resignation,Better Career Opportunity,60
+137,2025-07,2025,Termination,Performance Issues,0
+142,2024-08,2024,Retirement,Retirement,30
+149,2025-10,2025,Resignation,Health Issues,60
+152,2024-03,2024,Retirement,Performance Issues,15
+153,2024-07,2024,Resignation,Performance Issues,60
+164,2025-07,2025,Resignation,Better Career Opportunity,60
+165,2025-08,2025,Resignation,Better Career Opportunity,0
+166,2025-11,2025,Resignation,Retirement,30
+172,2025-08,2025,Resignation,Personal Reasons,30
+174,2025-08,2025,Retirement,Health Issues,0
+189,2025-02,2025,Termination,Health Issues,0
+190,2025-08,2025,Resignation,Retirement,60
+201,2025-02,2025,Retirement,Company Restructuring,30
+204,2025-01,2025,Termination,Higher Education,30
+208,2025-06,2025,Retirement,Relocation,90
+209,2025-11,2025,Retirement,Higher Education,60
+214,2025-11,2025,Termination,Personal Reasons,15
+227,2025-09,2025,Retirement,Higher Education,90
+230,2025-07,2025,Termination,Retirement,0
+231,2024-06,2024,Resignation,Retirement,90
+233,2024-01,2024,Resignation,End of Contract,0
+235,2024-01,2024,Termination,Higher Education,60
+237,2025-10,2025,Termination,Retirement,0
+240,2024-04,2024,Resignation,End of Contract,0
+241,2024-10,2024,Retirement,Relocation,60
+254,2025-09,2025,Resignation,Company Restructuring,0
+257,2025-02,2025,Termination,Higher Education,90
+261,2025-09,2025,Resignation,Health Issues,60
+272,2025-12,2025,Resignation,Retirement,90
+275,2025-03,2025,Retirement,Higher Education,60
+277,2024-09,2024,Resignation,Personal Reasons,15
+279,2024-08,2024,Resignation,Retirement,60
+281,2025-03,2025,Resignation,End of Contract,90
+283,2024-03,2024,Resignation,End of Contract,30
+285,2024-07,2024,Resignation,Performance Issues,30
+298,2024-05,2024,Retirement,Personal Reasons,60
+299,2025-02,2025,Termination,Better Career Opportunity,90
+304,2024-03,2024,Contract End,Personal Reasons,15
+307,2025-03,2025,Termination,Better Career Opportunity,60
+308,2025-06,2025,Retirement,Better Career Opportunity,0
+309,2024-08,2024,Retirement,Company Restructuring,90
+316,2024-12,2024,Resignation,Company Restructuring,60
+317,2024-04,2024,Resignation,Performance Issues,0
+318,2024-12,2024,Resignation,Performance Issues,15
+323,2024-09,2024,Retirement,Higher Education,60
+324,2025-04,2025,Resignation,End of Contract,15
+325,2024-01,2024,Resignation,Better Career Opportunity,30
+330,2025-01,2025,Resignation,Better Career Opportunity,60
+333,2024-03,2024,Retirement,Better Career Opportunity,90
+336,2024-06,2024,Resignation,End of Contract,60
+348,2025-10,2025,Termination,Performance Issues,90
+351,2025-06,2025,Retirement,Retirement,60
+366,2024-02,2024,Resignation,Retirement,60
+367,2025-04,2025,Retirement,Retirement,90
+369,2024-05,2024,Resignation,Health Issues,90
+370,2024-04,2024,Termination,Performance Issues,30
+371,2024-06,2024,Retirement,Relocation,30
+382,2024-07,2024,Resignation,Company Restructuring,30
+383,2024-06,2024,Retirement,Personal Reasons,30
+384,2025-12,2025,Resignation,Retirement,15
+391,2024-10,2024,Resignation,Relocation,60
+397,2025-04,2025,Resignation,Health Issues,30
+401,2025-01,2025,Resignation,Health Issues,15
+404,2024-11,2024,Contract End,Better Career Opportunity,60
+407,2024-11,2024,Resignation,Retirement,15
+410,2025-06,2025,Resignation,Higher Education,90
+421,2024-06,2024,Termination,Better Career Opportunity,90
+429,2024-07,2024,Resignation,Performance Issues,60
+435,2024-10,2024,Resignation,Personal Reasons,15
+437,2025-03,2025,Resignation,Higher Education,0
+443,2024-10,2024,Termination,Health Issues,0
+444,2024-10,2024,Resignation,Personal Reasons,90
+448,2024-05,2024,Termination,Retirement,15
+450,2024-09,2024,Resignation,Relocation,15
+462,2025-09,2025,Resignation,Personal Reasons,15
+463,2024-11,2024,Retirement,Better Career Opportunity,60
+465,2024-05,2024,Resignation,Company Restructuring,0
+467,2024-03,2024,Resignation,Retirement,90
+468,2025-09,2025,Retirement,Higher Education,60
+475,2024-09,2024,Resignation,Health Issues,90
+481,2025-11,2025,Resignation,Company Restructuring,15
+490,2025-01,2025,Resignation,End of Contract,0
+494,2024-04,2024,Resignation,Health Issues,15
+496,2024-06,2024,Resignation,Better Career Opportunity,30
+498,2024-01,2024,Resignation,Better Career Opportunity,90
+501,2025-02,2025,Resignation,Company Restructuring,0
+505,2025-02,2025,Resignation,Health Issues,30
+510,2025-09,2025,Resignation,Personal Reasons,60
+516,2024-09,2024,Resignation,Retirement,0
+524,2024-06,2024,Termination,End of Contract,0
+528,2025-12,2025,Resignation,Higher Education,30
+533,2024-07,2024,Resignation,End of Contract,0
+541,2024-10,2024,Resignation,Performance Issues,15
+542,2024-05,2024,Resignation,End of Contract,30
+551,2025-01,2025,Resignation,Performance Issues,0
+555,2024-08,2024,Resignation,Performance Issues,0
+562,2024-03,2024,Retirement,Health Issues,15
+563,2024-11,2024,Retirement,Performance Issues,30
+567,2025-10,2025,Resignation,End of Contract,60
+573,2024-03,2024,Termination,Higher Education,0
+574,2024-03,2024,Termination,Higher Education,90
+586,2024-04,2024,Resignation,Performance Issues,15
+598,2024-03,2024,Resignation,Higher Education,15
+609,2024-05,2024,Resignation,Company Restructuring,90
+611,2025-09,2025,Resignation,Performance Issues,15
+612,2024-12,2024,Resignation,Performance Issues,60
+615,2025-07,2025,Resignation,Relocation,0
+621,2025-10,2025,Resignation,Health Issues,15
+626,2025-07,2025,Resignation,Retirement,0
+629,2025-09,2025,Resignation,Company Restructuring,30
+632,2024-11,2024,Resignation,Health Issues,15
+637,2025-09,2025,Termination,Performance Issues,30
+647,2025-03,2025,Resignation,Health Issues,60
+648,2025-05,2025,Resignation,Company Restructuring,60
+652,2025-09,2025,Resignation,Higher Education,30
+668,2024-09,2024,Resignation,Retirement,15
+670,2024-01,2024,Resignation,Performance Issues,0
+672,2025-02,2025,Termination,Company Restructuring,30
+674,2024-05,2024,Retirement,Performance Issues,60
+677,2025-09,2025,Retirement,Performance Issues,90
+682,2024-02,2024,Resignation,Health Issues,60
+683,2025-01,2025,Termination,Company Restructuring,30
+685,2025-02,2025,Resignation,Retirement,15
+688,2024-09,2024,Termination,Higher Education,15
+689,2024-09,2024,Resignation,Company Restructuring,90
+708,2024-10,2024,Resignation,Company Restructuring,0
+713,2024-09,2024,Resignation,Better Career Opportunity,60
+718,2025-03,2025,Termination,Company Restructuring,90
+720,2025-07,2025,Resignation,Higher Education,0
+732,2024-09,2024,Contract End,Performance Issues,0
+735,2025-10,2025,Resignation,Higher Education,0
+744,2024-11,2024,Retirement,Health Issues,60
+745,2024-06,2024,Retirement,Company Restructuring,15
+747,2025-05,2025,Resignation,Relocation,0
+767,2025-08,2025,Resignation,Personal Reasons,60
+778,2025-10,2025,Resignation,Personal Reasons,15
+779,2024-05,2024,Resignation,Health Issues,90
+780,2024-10,2024,Termination,Higher Education,0
+781,2025-04,2025,Resignation,End of Contract,15
+796,2024-06,2024,Resignation,Performance Issues,15
+801,2025-07,2025,Resignation,End of Contract,15
+809,2025-05,2025,Resignation,Relocation,90
+815,2024-06,2024,Resignation,Relocation,30
+817,2024-12,2024,Resignation,End of Contract,15
+822,2025-06,2025,Resignation,Performance Issues,90
+823,2024-07,2024,Retirement,Company Restructuring,30
+829,2024-06,2024,Retirement,End of Contract,15
+831,2024-02,2024,Resignation,Relocation,90
+834,2024-01,2024,Termination,Performance Issues,90
+848,2025-08,2025,Termination,Better Career Opportunity,90
+851,2024-12,2024,Resignation,Company Restructuring,30
+868,2024-02,2024,Resignation,End of Contract,15
+880,2025-01,2025,Resignation,Relocation,30
+893,2025-11,2025,Resignation,Higher Education,0
+904,2024-06,2024,Resignation,Performance Issues,0
+907,2024-06,2024,Resignation,Relocation,0
+910,2025-03,2025,Resignation,Company Restructuring,30
+911,2024-06,2024,Termination,Relocation,15
+914,2025-12,2025,Retirement,Better Career Opportunity,15
+925,2024-06,2024,Resignation,Health Issues,90
+938,2024-07,2024,Resignation,Higher Education,0
+943,2024-01,2024,Resignation,Retirement,0
+948,2024-12,2024,Termination,Higher Education,15
+954,2024-06,2024,Resignation,Relocation,0
+960,2024-10,2024,Resignation,End of Contract,15
+968,2025-04,2025,Resignation,Personal Reasons,0
+970,2024-10,2024,Termination,Relocation,15
+971,2024-07,2024,Contract End,Retirement,90
+974,2025-09,2025,Resignation,Better Career Opportunity,60
+975,2024-03,2024,Resignation,Performance Issues,60
+978,2025-02,2025,Termination,Better Career Opportunity,15
+981,2024-10,2024,Termination,Retirement,0
+983,2025-09,2025,Resignation,Relocation,90
+986,2024-11,2024,Resignation,Health Issues,15
+988,2025-06,2025,Resignation,Retirement,30
+994,2024-12,2024,Termination,Company Restructuring,30
+995,2024-07,2024,Termination,Higher Education,30
+997,2024-04,2024,Termination,Health Issues,90
+1003,2025-02,2025,Resignation,Relocation,60
+1004,2024-11,2024,Resignation,Health Issues,30
+1009,2024-12,2024,Retirement,Better Career Opportunity,90
+1014,2025-12,2025,Termination,Health Issues,60
+1016,2024-02,2024,Resignation,Relocation,0
+1023,2024-08,2024,Resignation,Higher Education,30
+1025,2024-02,2024,Resignation,Better Career Opportunity,60
+1030,2024-06,2024,Resignation,Retirement,0
+1060,2024-12,2024,Resignation,End of Contract,15
+1077,2025-01,2025,Resignation,Health Issues,90
+1079,2025-08,2025,Resignation,Retirement,30
+1087,2025-08,2025,Termination,Performance Issues,30
+1094,2025-03,2025,Resignation,Higher Education,90
+1101,2024-11,2024,Termination,Higher Education,0
+1103,2025-12,2025,Resignation,Health Issues,90
+1105,2025-06,2025,Resignation,Higher Education,15
+1118,2024-12,2024,Termination,Company Restructuring,90
+1121,2024-02,2024,Termination,Performance Issues,0
+1125,2024-09,2024,Contract End,Relocation,30
+1129,2025-07,2025,Resignation,Health Issues,15
+1132,2024-10,2024,Resignation,End of Contract,60
+1136,2025-03,2025,Termination,End of Contract,60
+1142,2024-10,2024,Resignation,Retirement,0
+1143,2025-12,2025,Contract End,End of Contract,30
+1146,2024-03,2024,Retirement,Better Career Opportunity,30
+1147,2024-12,2024,Resignation,Higher Education,0
+1149,2024-05,2024,Resignation,End of Contract,90
+1159,2024-06,2024,Resignation,Company Restructuring,0
+1164,2025-04,2025,Resignation,Higher Education,30
+1172,2024-12,2024,Resignation,Personal Reasons,0
+1175,2024-04,2024,Resignation,Better Career Opportunity,90
+1176,2024-03,2024,Resignation,Health Issues,15
+1177,2024-10,2024,Resignation,Personal Reasons,30
+1186,2024-04,2024,Resignation,Higher Education,60
+1194,2025-06,2025,Resignation,Higher Education,60
+1195,2025-02,2025,Resignation,Performance Issues,30
+1196,2025-06,2025,Resignation,Higher Education,60
+1206,2024-03,2024,Resignation,Retirement,60
+1208,2024-01,2024,Resignation,Company Restructuring,90
+1218,2025-01,2025,Retirement,Health Issues,30
+1220,2024-03,2024,Contract End,Performance Issues,15
+1223,2025-09,2025,Resignation,Higher Education,60
+1229,2025-08,2025,Resignation,Relocation,15
+1234,2025-03,2025,Resignation,Higher Education,0
+1236,2024-12,2024,Resignation,Retirement,90
+1238,2024-07,2024,Resignation,Retirement,60
+1241,2025-03,2025,Resignation,Retirement,30
+1245,2024-02,2024,Resignation,Higher Education,15
+1252,2025-11,2025,Termination,Performance Issues,60
+1257,2024-07,2024,Resignation,Relocation,60
+1260,2024-12,2024,Resignation,Performance Issues,60
+1266,2024-06,2024,Resignation,Company Restructuring,0
+1271,2025-06,2025,Resignation,Personal Reasons,15
+1273,2024-01,2024,Retirement,Personal Reasons,0
+1283,2024-02,2024,Resignation,Health Issues,90
+1289,2024-08,2024,Resignation,Better Career Opportunity,15
+1307,2025-07,2025,Resignation,Retirement,0
+1308,2024-12,2024,Resignation,Performance Issues,60
+1310,2025-05,2025,Contract End,Personal Reasons,0
+1312,2025-11,2025,Termination,Retirement,30
+1314,2024-12,2024,Resignation,Retirement,30
+1321,2025-08,2025,Resignation,Retirement,0
+1322,2025-08,2025,Resignation,Retirement,30
+1323,2025-02,2025,Resignation,Performance Issues,30
+1324,2025-04,2025,Contract End,Personal Reasons,15
+1335,2025-12,2025,Termination,Health Issues,30
+1337,2024-05,2024,Resignation,Personal Reasons,60
+1339,2025-01,2025,Resignation,Health Issues,90
+1342,2025-10,2025,Retirement,Personal Reasons,15
+1344,2025-01,2025,Resignation,Performance Issues,30
+1351,2024-04,2024,Resignation,Higher Education,60
+1356,2024-11,2024,Resignation,End of Contract,60
+1357,2025-07,2025,Resignation,Higher Education,15
+1361,2024-07,2024,Resignation,Health Issues,15
+1364,2025-10,2025,Retirement,Performance Issues,0
+1367,2024-06,2024,Resignation,Relocation,30
+1373,2024-09,2024,Resignation,Performance Issues,60
+1377,2024-07,2024,Resignation,Health Issues,15
+1379,2025-05,2025,Resignation,Higher Education,0
+1383,2025-05,2025,Retirement,Performance Issues,60
+1387,2025-11,2025,Contract End,Health Issues,0
+1388,2024-03,2024,Resignation,Higher Education,60
+1396,2024-10,2024,Resignation,Relocation,0
+1397,2024-05,2024,Resignation,Relocation,30
+1400,2025-02,2025,Contract End,Company Restructuring,15
+1409,2025-10,2025,Resignation,Performance Issues,0
+1410,2025-10,2025,Termination,End of Contract,30
+1411,2024-06,2024,Resignation,Health Issues,90
+1415,2024-06,2024,Resignation,Health Issues,15
+1416,2025-05,2025,Resignation,Performance Issues,60
+1418,2025-05,2025,Resignation,Relocation,30
+1430,2024-05,2024,Resignation,Higher Education,15
+1432,2025-01,2025,Retirement,Personal Reasons,15
+1433,2024-11,2024,Resignation,Performance Issues,60
+1441,2024-02,2024,Resignation,Performance Issues,60
+1444,2025-11,2025,Resignation,Retirement,15
+1445,2025-09,2025,Termination,Health Issues,30
+1449,2024-03,2024,Resignation,End of Contract,60
+1450,2024-04,2024,Resignation,End of Contract,0
+1455,2025-12,2025,Resignation,Relocation,90
+1458,2024-10,2024,Termination,Health Issues,90
+1478,2024-07,2024,Resignation,Higher Education,90
+1479,2025-03,2025,Resignation,End of Contract,90
+1480,2025-07,2025,Resignation,Personal Reasons,15
+1482,2024-06,2024,Resignation,Retirement,0
+1483,2024-01,2024,Resignation,Better Career Opportunity,30
+1485,2024-09,2024,Resignation,End of Contract,30
+1487,2025-11,2025,Resignation,Performance Issues,15
+1491,2025-06,2025,Resignation,Personal Reasons,30
+1498,2025-12,2025,Resignation,Relocation,15
+1499,2025-05,2025,Termination,Better Career Opportunity,60
+1501,2024-10,2024,Termination,Personal Reasons,60
+1506,2025-12,2025,Retirement,Retirement,15
+1509,2024-09,2024,Termination,Personal Reasons,0
+1512,2024-06,2024,Resignation,Company Restructuring,60
+1514,2025-05,2025,Retirement,Relocation,60
+1522,2024-04,2024,Resignation,Higher Education,15
+1529,2025-06,2025,Resignation,Better Career Opportunity,90
+1534,2024-06,2024,Resignation,Relocation,60
+1536,2024-04,2024,Resignation,Health Issues,15
+1538,2024-04,2024,Resignation,Higher Education,60
+1545,2024-03,2024,Termination,Higher Education,60
+1547,2025-04,2025,Resignation,Health Issues,0
+1550,2024-11,2024,Termination,Performance Issues,30
+1551,2024-01,2024,Resignation,Higher Education,90
+1553,2025-03,2025,Resignation,Relocation,90
+1556,2024-12,2024,Resignation,Retirement,60
+1560,2025-02,2025,Resignation,Relocation,15
+1562,2024-10,2024,Termination,Health Issues,15
+1563,2024-06,2024,Resignation,Personal Reasons,90
+1567,2025-11,2025,Resignation,Retirement,60
+1578,2024-04,2024,Resignation,Retirement,30
+1584,2024-07,2024,Termination,Personal Reasons,15
+1591,2024-10,2024,Resignation,Better Career Opportunity,90
+1605,2024-03,2024,Resignation,Performance Issues,0
+1610,2024-08,2024,Contract End,End of Contract,15
+1617,2025-03,2025,Resignation,Personal Reasons,15
+1619,2024-10,2024,Resignation,Better Career Opportunity,0
+1624,2024-01,2024,Resignation,End of Contract,30
+1625,2024-08,2024,Termination,Retirement,90
+1626,2025-05,2025,Resignation,Higher Education,30
+1629,2024-01,2024,Resignation,Company Restructuring,60
+1630,2025-12,2025,Termination,Retirement,60
+1631,2025-03,2025,Resignation,Company Restructuring,90
+1642,2025-06,2025,Resignation,End of Contract,90
+1646,2024-02,2024,Resignation,Better Career Opportunity,60
+1649,2024-12,2024,Resignation,Performance Issues,90
+1660,2025-12,2025,Resignation,Relocation,15
+1661,2024-11,2024,Resignation,Health Issues,90
+1673,2025-11,2025,Resignation,Personal Reasons,30
+1683,2025-11,2025,Retirement,Better Career Opportunity,30
+1684,2025-08,2025,Resignation,Company Restructuring,0
+1687,2025-10,2025,Resignation,Company Restructuring,15
+1696,2024-06,2024,Termination,Retirement,90
+1700,2025-03,2025,Resignation,Personal Reasons,90
+1704,2025-06,2025,Resignation,Higher Education,30
+1714,2025-06,2025,Retirement,End of Contract,0
+1715,2025-06,2025,Resignation,Relocation,15
+1717,2025-05,2025,Contract End,End of Contract,90
+1720,2024-07,2024,Contract End,Company Restructuring,0
+1724,2025-01,2025,Termination,Personal Reasons,90
+1725,2024-07,2024,Resignation,End of Contract,0
+1727,2025-09,2025,Resignation,Performance Issues,0
+1729,2024-01,2024,Resignation,Relocation,30
+1733,2025-11,2025,Resignation,Better Career Opportunity,30
+1738,2025-04,2025,Termination,End of Contract,60
+1752,2025-04,2025,Resignation,Higher Education,30
+1764,2025-07,2025,Resignation,Relocation,15
+1766,2025-04,2025,Termination,Relocation,30
+1769,2025-12,2025,Retirement,Relocation,90
+1778,2024-07,2024,Resignation,Personal Reasons,90
+1779,2024-12,2024,Resignation,Relocation,0
+1795,2025-06,2025,Resignation,Better Career Opportunity,15
+1803,2025-07,2025,Resignation,Personal Reasons,15
+1805,2024-05,2024,Resignation,Company Restructuring,30
+1810,2024-07,2024,Retirement,Higher Education,15
+1815,2025-05,2025,Contract End,Personal Reasons,30
+1828,2024-10,2024,Resignation,Relocation,60
+1829,2024-08,2024,Resignation,Better Career Opportunity,15
+1839,2024-07,2024,Termination,Retirement,90
+1842,2025-06,2025,Resignation,Company Restructuring,30
+1844,2025-04,2025,Resignation,Company Restructuring,90
+1846,2025-07,2025,Resignation,Company Restructuring,30
+1850,2024-11,2024,Resignation,Retirement,60
+1858,2024-08,2024,Resignation,Personal Reasons,15
+1859,2024-06,2024,Resignation,Better Career Opportunity,30
+1863,2025-05,2025,Resignation,Personal Reasons,30
+1864,2024-03,2024,Resignation,Performance Issues,60
+1866,2024-07,2024,Termination,Health Issues,90
+1870,2024-02,2024,Resignation,Better Career Opportunity,60
+1872,2024-09,2024,Resignation,Better Career Opportunity,90
+1875,2025-07,2025,Resignation,Higher Education,30
+1881,2024-04,2024,Retirement,Performance Issues,15
+1883,2024-01,2024,Contract End,End of Contract,30
+1884,2025-02,2025,Resignation,Relocation,60
+1886,2025-03,2025,Resignation,Personal Reasons,30
+1889,2024-07,2024,Resignation,Performance Issues,60
+1892,2024-07,2024,Resignation,Relocation,0
+1896,2024-04,2024,Resignation,End of Contract,0
+1897,2025-10,2025,Resignation,Better Career Opportunity,90
+1902,2025-12,2025,Resignation,Performance Issues,60
+1904,2025-10,2025,Resignation,Health Issues,30
+1906,2024-01,2024,Resignation,Performance Issues,90
+1909,2025-11,2025,Resignation,Health Issues,0
+1910,2025-01,2025,Resignation,End of Contract,30
+1922,2024-08,2024,Contract End,Retirement,30
+1932,2025-11,2025,Termination,Better Career Opportunity,15
+1935,2024-04,2024,Resignation,Higher Education,15
+1936,2024-03,2024,Resignation,Relocation,60
+1941,2025-04,2025,Resignation,End of Contract,60
+1945,2024-12,2024,Resignation,Company Restructuring,30
+1949,2024-03,2024,Resignation,Personal Reasons,90
+1950,2025-03,2025,Resignation,Better Career Opportunity,0
+1963,2025-03,2025,Retirement,Better Career Opportunity,0
+1966,2024-06,2024,Resignation,Personal Reasons,90
+1968,2025-09,2025,Resignation,Retirement,0
+1977,2025-10,2025,Resignation,Company Restructuring,15
+1978,2025-03,2025,Contract End,Better Career Opportunity,60
+1980,2025-08,2025,Retirement,Company Restructuring,0
+1981,2025-11,2025,Resignation,Company Restructuring,60
+1984,2025-08,2025,Resignation,Higher Education,30
+1985,2025-01,2025,Termination,End of Contract,30
+1988,2024-02,2024,Resignation,Personal Reasons,0
+1999,2025-11,2025,Retirement,End of Contract,0
+2000,2025-09,2025,Retirement,Retirement,30
+2008,2025-03,2025,Resignation,Higher Education,60
+2010,2024-05,2024,Resignation,Company Restructuring,15
+2012,2024-06,2024,Resignation,Retirement,0
+2017,2025-02,2025,Termination,End of Contract,30
+2024,2024-11,2024,Resignation,Relocation,90
+2025,2025-11,2025,Resignation,Health Issues,15
+2033,2025-06,2025,Termination,Better Career Opportunity,60
+2037,2024-02,2024,Resignation,Company Restructuring,0
+2050,2025-03,2025,Termination,End of Contract,30
+2053,2025-03,2025,Resignation,Health Issues,60
+2058,2024-12,2024,Resignation,Personal Reasons,0
+2068,2024-05,2024,Termination,Health Issues,90
+2080,2024-02,2024,Termination,Higher Education,30
+2091,2025-04,2025,Resignation,Company Restructuring,0
+2094,2025-04,2025,Resignation,Company Restructuring,15
+2109,2024-07,2024,Resignation,Company Restructuring,60
+2121,2025-02,2025,Resignation,Health Issues,90
+2122,2025-01,2025,Contract End,Company Restructuring,0
+2127,2025-09,2025,Resignation,Performance Issues,0
+2128,2024-07,2024,Resignation,Company Restructuring,0
+2129,2025-05,2025,Retirement,Health Issues,30
+2130,2025-07,2025,Resignation,End of Contract,15
+2136,2025-08,2025,Contract End,Retirement,60
+2141,2024-08,2024,Resignation,Health Issues,90
+2146,2025-07,2025,Resignation,Higher Education,30
+2148,2024-12,2024,Resignation,Better Career Opportunity,15
+2155,2025-03,2025,Resignation,Company Restructuring,0
+2157,2025-12,2025,Resignation,Better Career Opportunity,30
+2164,2025-05,2025,Contract End,Better Career Opportunity,15
+2167,2025-02,2025,Termination,Better Career Opportunity,90
+2171,2024-02,2024,Resignation,Relocation,60
+2173,2024-07,2024,Resignation,Better Career Opportunity,90
+2181,2024-04,2024,Termination,Company Restructuring,90
+2182,2025-02,2025,Contract End,Relocation,15
+2186,2024-08,2024,Resignation,Better Career Opportunity,15
+2195,2024-06,2024,Resignation,Relocation,15
+2197,2025-09,2025,Resignation,Personal Reasons,0
+2198,2025-03,2025,Resignation,End of Contract,90
+2200,2024-04,2024,Resignation,Performance Issues,30
+2202,2024-11,2024,Retirement,Retirement,15
+2207,2025-12,2025,Resignation,Relocation,30
+2209,2024-08,2024,Resignation,Relocation,30
+2213,2025-02,2025,Resignation,Higher Education,15
+2215,2025-05,2025,Resignation,Better Career Opportunity,0
+2217,2025-04,2025,Termination,Better Career Opportunity,0
+2223,2024-10,2024,Resignation,Company Restructuring,60
+2225,2025-05,2025,Resignation,Personal Reasons,90
+2226,2024-11,2024,Resignation,Performance Issues,90
+2250,2024-08,2024,Resignation,Relocation,30
+2252,2025-10,2025,Termination,End of Contract,0
+2253,2024-06,2024,Resignation,Performance Issues,90
+2254,2024-06,2024,Resignation,Retirement,0
+2255,2025-10,2025,Resignation,Personal Reasons,30
+2259,2024-08,2024,Retirement,Relocation,15
+2260,2025-02,2025,Termination,Relocation,90
+2264,2024-07,2024,Resignation,Relocation,60
+2267,2024-12,2024,Contract End,Performance Issues,15
+2277,2025-11,2025,Termination,Company Restructuring,15
+2282,2024-08,2024,Resignation,End of Contract,90
+2286,2025-04,2025,Termination,Retirement,60
+2290,2025-05,2025,Resignation,Personal Reasons,60
+2300,2024-04,2024,Resignation,Personal Reasons,90
+2301,2025-12,2025,Resignation,End of Contract,60
+2303,2025-04,2025,Resignation,Performance Issues,15
+2311,2024-03,2024,Resignation,Retirement,60
+2316,2024-09,2024,Resignation,End of Contract,30
+2320,2024-12,2024,Retirement,Health Issues,0
+2321,2024-12,2024,Resignation,Higher Education,0
+2322,2024-01,2024,Resignation,Health Issues,90
+2325,2024-07,2024,Resignation,Higher Education,0
+2326,2024-06,2024,Termination,Retirement,15
+2339,2025-07,2025,Resignation,Company Restructuring,15
+2341,2024-02,2024,Resignation,Relocation,0
+2342,2024-05,2024,Resignation,End of Contract,60
+2344,2025-11,2025,Resignation,Health Issues,90
+2346,2024-02,2024,Resignation,Higher Education,15
+2351,2025-08,2025,Termination,Higher Education,15
+2352,2024-11,2024,Termination,Retirement,60
+2355,2024-06,2024,Resignation,Health Issues,60
+2357,2025-11,2025,Termination,Better Career Opportunity,30
+2360,2025-08,2025,Retirement,Personal Reasons,90
+2368,2025-08,2025,Resignation,End of Contract,15
+2370,2024-12,2024,Contract End,Retirement,0
+2373,2024-02,2024,Retirement,Health Issues,30
+2374,2025-08,2025,Resignation,Company Restructuring,90
+2379,2024-04,2024,Termination,Higher Education,90
+2383,2024-06,2024,Resignation,Personal Reasons,60
+2384,2024-11,2024,Resignation,Personal Reasons,15
+2390,2025-08,2025,Resignation,Personal Reasons,0
+2393,2025-02,2025,Resignation,Company Restructuring,90
+2398,2024-10,2024,Resignation,End of Contract,30
+2402,2024-04,2024,Resignation,Retirement,15
+2412,2025-10,2025,Termination,Personal Reasons,0
+2424,2025-10,2025,Resignation,Relocation,60
+2430,2025-10,2025,Resignation,Company Restructuring,90
+2433,2024-02,2024,Resignation,Higher Education,90
+2438,2025-11,2025,Resignation,Performance Issues,30
+2442,2024-05,2024,Resignation,Better Career Opportunity,30
+2445,2025-01,2025,Retirement,End of Contract,0
+2446,2024-06,2024,Resignation,Better Career Opportunity,0
+2447,2024-02,2024,Resignation,Health Issues,15
+2462,2025-07,2025,Resignation,Performance Issues,0
+2463,2024-07,2024,Resignation,Better Career Opportunity,15
+2468,2024-10,2024,Resignation,Relocation,90
+2469,2024-03,2024,Retirement,Relocation,30
+2470,2025-11,2025,Resignation,Better Career Opportunity,0
+2484,2025-08,2025,Termination,Retirement,90
+2485,2024-07,2024,Termination,Personal Reasons,60
+2487,2024-05,2024,Resignation,Company Restructuring,60
+2492,2024-05,2024,Resignation,Relocation,0
+2500,2025-05,2025,Retirement,Health Issues,15
+2505,2025-09,2025,Resignation,Retirement,90
+2515,2025-04,2025,Resignation,Health Issues,30
+2520,2024-10,2024,Resignation,Better Career Opportunity,90
+2521,2025-03,2025,Retirement,Health Issues,15
+2526,2025-12,2025,Resignation,Performance Issues,90
+2532,2024-08,2024,Resignation,Company Restructuring,30
+2534,2025-05,2025,Resignation,Performance Issues,15
+2539,2024-12,2024,Resignation,End of Contract,30
+2541,2025-05,2025,Resignation,Health Issues,30
+2547,2024-04,2024,Contract End,End of Contract,0
+2549,2025-12,2025,Retirement,End of Contract,0
+2551,2025-03,2025,Resignation,Company Restructuring,60
+2552,2025-05,2025,Resignation,Company Restructuring,0
+2555,2025-04,2025,Resignation,Health Issues,90
+2559,2025-12,2025,Termination,Relocation,60
+2561,2024-01,2024,Resignation,Company Restructuring,90
+2569,2025-08,2025,Resignation,End of Contract,30
+2572,2025-07,2025,Resignation,Health Issues,60
+2577,2024-01,2024,Resignation,Health Issues,15
+2582,2025-03,2025,Resignation,Higher Education,90
+2587,2025-09,2025,Resignation,Performance Issues,30
+2604,2025-09,2025,Resignation,Health Issues,30
+2606,2024-05,2024,Resignation,Higher Education,30
+2614,2024-09,2024,Resignation,Retirement,0
+2618,2025-12,2025,Resignation,Personal Reasons,90
+2619,2025-01,2025,Resignation,Company Restructuring,30
+2622,2024-09,2024,Contract End,End of Contract,15
+2624,2024-11,2024,Contract End,Personal Reasons,30
+2626,2024-12,2024,Resignation,Relocation,90
+2629,2024-07,2024,Retirement,Better Career Opportunity,90
+2630,2024-11,2024,Resignation,End of Contract,60
+2633,2025-10,2025,Resignation,Relocation,60
+2642,2025-10,2025,Resignation,Personal Reasons,0
+2644,2024-06,2024,Resignation,Performance Issues,60
+2649,2024-05,2024,Resignation,Higher Education,60
+2658,2024-10,2024,Resignation,Relocation,0
+2665,2025-11,2025,Resignation,Performance Issues,90
+2667,2024-11,2024,Resignation,Relocation,30
+2669,2024-09,2024,Termination,Performance Issues,15
+2670,2024-01,2024,Termination,Better Career Opportunity,0
+2678,2024-09,2024,Termination,Better Career Opportunity,0
+2680,2024-01,2024,Resignation,Company Restructuring,30
+2682,2025-07,2025,Resignation,Relocation,0
+2683,2025-01,2025,Resignation,Company Restructuring,90
+2685,2024-09,2024,Termination,Company Restructuring,30
+2686,2025-09,2025,Retirement,Health Issues,15
+2687,2025-03,2025,Contract End,Relocation,15
+2694,2024-02,2024,Resignation,End of Contract,15
+2699,2024-09,2024,Resignation,Personal Reasons,90
+2713,2025-08,2025,Resignation,Company Restructuring,90
+2714,2025-10,2025,Resignation,Personal Reasons,90
+2716,2024-11,2024,Resignation,Better Career Opportunity,0
+2720,2025-05,2025,Resignation,Personal Reasons,0
+2721,2025-05,2025,Resignation,Personal Reasons,90
+2738,2025-05,2025,Termination,Better Career Opportunity,0
+2752,2024-04,2024,Resignation,Personal Reasons,60
+2754,2024-01,2024,Resignation,Performance Issues,90
+2756,2025-12,2025,Termination,Performance Issues,15
+2760,2025-10,2025,Resignation,Performance Issues,90
+2772,2025-11,2025,Termination,End of Contract,0
+2774,2024-02,2024,Resignation,Relocation,15
+2775,2025-02,2025,Contract End,Health Issues,30
+2779,2024-06,2024,Resignation,Health Issues,30
+2781,2024-04,2024,Termination,Better Career Opportunity,30
+2783,2024-02,2024,Termination,Relocation,0
+2784,2024-02,2024,Resignation,End of Contract,15
+2790,2025-07,2025,Termination,Higher Education,30
+2793,2025-08,2025,Resignation,Relocation,15
+2795,2024-09,2024,Termination,Better Career Opportunity,60
+2799,2025-11,2025,Resignation,Health Issues,15
+2804,2025-10,2025,Resignation,Performance Issues,15
+2812,2024-05,2024,Resignation,Better Career Opportunity,15
+2815,2024-12,2024,Resignation,Retirement,15
+2829,2025-10,2025,Termination,Company Restructuring,60
+2831,2024-12,2024,Resignation,Relocation,90
+2841,2024-12,2024,Contract End,Personal Reasons,15
+2852,2024-09,2024,Termination,Higher Education,15
+2853,2024-02,2024,Resignation,Higher Education,0
+2857,2024-12,2024,Retirement,Retirement,90
+2858,2024-04,2024,Resignation,Personal Reasons,90
+2865,2024-04,2024,Resignation,Retirement,60
+2867,2025-11,2025,Resignation,Health Issues,30
+2869,2025-09,2025,Resignation,End of Contract,60
+2875,2025-03,2025,Resignation,Higher Education,90
+2876,2025-05,2025,Termination,Health Issues,90
+2882,2025-11,2025,Retirement,Performance Issues,0
+2884,2024-06,2024,Termination,Company Restructuring,15
+2887,2024-04,2024,Retirement,Retirement,30
+2891,2024-04,2024,Resignation,Health Issues,90
+2899,2025-12,2025,Resignation,Company Restructuring,60
+2901,2024-11,2024,Resignation,End of Contract,15
+2909,2025-08,2025,Resignation,Company Restructuring,60
+2912,2024-11,2024,Resignation,Higher Education,0
+2920,2024-07,2024,Termination,Health Issues,0
+2926,2024-04,2024,Resignation,Better Career Opportunity,90
+2928,2024-10,2024,Resignation,Personal Reasons,15
+2934,2025-02,2025,Resignation,Personal Reasons,15
+2936,2024-04,2024,Resignation,Performance Issues,90
+2937,2024-10,2024,Resignation,Relocation,30
+2944,2024-07,2024,Resignation,Relocation,0
+2945,2024-05,2024,Resignation,Company Restructuring,90
+2948,2025-02,2025,Resignation,Retirement,60
+2949,2024-12,2024,Termination,Performance Issues,90
+2951,2024-04,2024,Resignation,Personal Reasons,30
+2953,2025-03,2025,Termination,Performance Issues,15
+2958,2025-01,2025,Resignation,Company Restructuring,30
+2963,2025-05,2025,Termination,Better Career Opportunity,60
+2967,2024-05,2024,Termination,End of Contract,15
+2968,2024-10,2024,Resignation,Retirement,0
+2969,2025-08,2025,Termination,End of Contract,15
+2971,2025-02,2025,Resignation,Better Career Opportunity,90
+2974,2025-11,2025,Resignation,Performance Issues,90
+2979,2024-10,2024,Resignation,End of Contract,60
+2985,2025-06,2025,Resignation,Personal Reasons,60
+2988,2024-02,2024,Termination,Health Issues,30
+2991,2025-11,2025,Resignation,Relocation,30

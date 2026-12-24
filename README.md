@@ -1,226 +1,121 @@
-# HR Workforce Analytics Dashboard
+# HR Workforce Analytics
 
-## 📌 Project Overview
+**6,022 employees are marked active. Can we use that number to calculate attrition?** The exit log tracks a different population. This case study shows how to spot that mismatch, report workforce trends across six Indian cities and test whether recent activity predicts exits.
 
-The **HR Workforce Analytics Dashboard** is an interactive Power BI solution designed to help HR leaders monitor workforce performance, employee costs, departmental profitability, and workforce distribution. The dashboard transforms raw HR data into actionable business insights through dynamic KPIs, charts, and drill-down analysis.
+**Python · SQLite · Power BI · DAX · scikit-learn**  |  Synthetic data through December 2025
 
-The report is built with a multi-page navigation system, allowing users to switch between different analytical views without leaving the dashboard.
+[Power BI report](dashboards/People%20Analytics.pbix) · [SQL analysis](sql/analysis.sql) · [Python pipeline](run_pipeline.py) · [51 DAX measures](dashboards/Measures.dax) · [Data dictionary](docs/data-dictionary.md) · [Model card](docs/model.md)
 
----
+## 01 · Workforce overview
 
-# 🎯 Business Objective
+![Workforce overview with active headcount by city and roster status by department](docs/screenshots/01.png)
 
-The primary goal of this dashboard is to help HR and business stakeholders:
+## Key business insights
 
-* Monitor workforce performance across departments.
-* Analyze employee salary and labor costs.
-* Identify the most profitable departments.
-* Understand employee distribution across cities.
-* Track organizational budget utilization.
-* Support data-driven workforce planning.
+| Question | Evidence | Recommended action |
+|---|---|---|
+| How large is the workforce? | Of 10,000 records, 904 have hire dates after 2025. Of the remaining 9,096, 6,022 are marked active. | Apply the same hire cutoff to every roster report. Obtain status history before reporting historical headcount. |
+| Where is payroll concentrated? | Hyderabad accounts for 1,067 active staff and 17.88% of annualized active salaries. The six-city total is ₹2,080.27 crore. | Separate headcount effects from salary differences before comparing city budgets. [City breakdown](reports/city_pay.csv) |
+| Did hiring grow? | Recorded starts rose from 888 in 2024 to 922 in 2025, up 3.83%. | Compare starts against approved staffing plans. The source has no applicant stages. [Yearly totals](reports/hiring_trend.csv) |
+| How much absence was recorded? | 38,951 of 783,000 scheduled staff-days were absent, about 4.97%. Recorded leave was counted separately. | Compare rates by month instead of raw absence totals. [Attendance](reports/sql/06.csv) |
+| Which programs warrant follow-up? | 6,381 of 8,000 enrollments were completed. Soft Skills had the largest volume and lowest completion rate at 78.86%. | Check course maturity and in-progress enrollments before revising content. [Training mix](reports/training_mix.csv) |
+| Can we predict exits? | Boosted trees averaged 0.5125 ROC-AUC. Historical prevalence had lower average probability error. | Keep aggregate monitoring. The experiment does not support individual targeting. [Quarterly evaluation](reports/sql/08.csv) |
 
----
+**A critical distinction.** The employee master uses EMP identifiers. Activity logs independently sample 3,000 numeric IDs. No verified crosswalk exists. The report separates the two populations and counts only the first exit for each activity ID. Dividing 654 exits by 6,022 active roster entries would give a misleading attrition rate.
 
-# 📄 Dashboard Pages
+## Dashboard gallery
 
-## 1. Executive Overview
+Open [People Analytics.pbix](dashboards/People%20Analytics.pbix) in Power BI Desktop. Start with the overview above, select a city or department and inspect the other visuals on that page. Filters are local to each page. The report includes **32 KPI cards, 27 slicers, 19 charts and eight detail tables**.
 
-Provides a high-level summary of workforce KPIs and organizational performance.
+### 02 · Demographics
 
-### KPIs
+Compare workforce representation and contract mix across departments and cities.
 
-* Net Revenue
-* Profit
-* Labor Cost
-* Total Employees
-* Annual Budget
+![Gender, work mode and contract distribution](docs/screenshots/02.png)
 
-### Visuals
+### 03 · Exit patterns
 
-* Gross Revenue by Department
-* Salary Distribution by Department
-* Profit by Department
-* Employee Distribution by City
-* Employee Performance Table
-* Max vs Min Salary Gauge
+Resignations account for 446 of 654 first recorded exits (68.2%). This is the share of exits classified as resignations.
 
----
+![First exits and resignations by month, type and reason](docs/screenshots/03.png)
 
-## 2. Employee Analysis
+### 04 · Compensation
 
-Focuses on employee-level insights including:
+Compare median and 90th percentile annual salaries for active staff by city.
 
-* Employee Performance
-* Goals Completed
-* Salary Analysis
-* Department-wise Employee Details
-* City-wise Employee Information
+![Annual pay distribution in lakh and crore](docs/screenshots/04.png)
 
----
+### 05 · Hiring cohorts
 
-## 3. Department Analysis
+Select a hire year to see how recorded starts vary by contract and work mode.
 
-Provides department-level comparisons including:
+![Recorded hires by year, employment type and work mode](docs/screenshots/05.png)
 
-* Revenue Contribution
-* Profit Contribution
-* Salary Expenses
-* Workforce Distribution
-* Department Performance
+### 06 · Attendance and leave
 
----
+Compare absences with recorded leave and check weekday overtime totals.
 
-# ✨ Dashboard Features
+![Attendance, leave and overtime for the 2025 activity panel](docs/screenshots/06.png)
 
-* Interactive Navigation Buttons
-* Multi-page report navigation
-* Dynamic KPI Cards
-* Department Filtering
-* Drill-down Analysis
-* Cross Filtering between visuals
-* Interactive Tooltips
-* Show/Hide Filter Panel
-* Responsive Report Layout
-* Executive-Level Dashboard Design
+### 07 · Performance and growth
 
----
+Review training completion alongside promotion counts and review ratings.
 
-# 📊 Key Insights Found
+![Reviews, promotions and training across 24 months](docs/screenshots/07.png)
 
-### Revenue
+### 08 · Attrition model audit
 
-* Total Net Revenue reached **2.62 Billion**.
-* Finance department generated one of the highest gross revenues.
-* Revenue is distributed fairly evenly across major departments.
+Select a quarter to compare ranking quality and probability error against a historical baseline.
 
-### Profitability
+![Out-of-time performance of logistic regression and gradient boosting](docs/screenshots/08.png)
 
-* Total organizational profit is **980 Million**.
-* Marketing contributes the highest departmental profit.
-* Some departments generate similar revenue but lower profitability due to higher operational costs.
+## Architecture
 
-### Labor Cost
+```mermaid
+flowchart TD
+    A["Nine synthetic CSV extracts"] --> B["Python validation"]
+    B --> C["SQLite warehouse"]
+    C --> D["Roster and hire cohorts"]
+    C --> E["First exits, attendance and development"]
+    C --> F["Eight SQL reports"]
+    B --> G["Rolling event counts"]
+    G --> H["Quarterly model evaluation"]
+    H --> C
+    D --> I["Five Power BI tables"]
+    E --> I
+    H --> I
+    I --> J["Power BI template and Desktop report"]
+```
 
-* Total labor cost is **324 Million**.
-* Salary spending remains relatively consistent across departments.
-* High salary expenses do not always translate into higher profits.
+[Warehouse SQL](sql/warehouse.sql) uses window functions, ranked exits, monthly aggregation before joins and reconciliation views. [Analysis queries](sql/analysis.sql) export one result per business question into [reports/sql](reports/sql). The [schema](reports/schema.csv) and [quality report](reports/quality.json) are generated with each run.
 
-### Workforce
+## Reproduce locally
 
-* Organization has **53 employees** in the dataset.
-* Employees are spread across multiple cities.
-* Bengaluru contains one of the largest employee populations.
+Download the project and run these commands from the extracted repository root with Python 3.12 or newer. SQLite is included with Python. No external database or private source folder is required.
 
-### Salary Analysis
+```bash
+python -m venv .venv
+# Windows PowerShell: .\.venv\Scripts\Activate.ps1
+# macOS or Linux: source .venv/bin/activate
+python -m pip install -r requirements.txt
+python run_pipeline.py
+python dashboards/build_report.py
+python verify.py
+```
 
-* Maximum salary is approximately **284M**.
-* Minimum salary is approximately **81M**.
-* Large salary variation suggests opportunities for compensation review.
+1. The pipeline validates the [reduced inputs](data/input), trains both models, writes CSVs and creates `reports/workforce.sqlite`. Open the database in a SQLite client to explore the views. The database is a generated artifact.
+2. The [report builder](dashboards/build_report.py) embeds the five reporting tables in [Workforce.pbit](dashboards/Workforce.pbit) using a local Power BI layout resource. Open the template in Desktop and use Save As to create a fresh PBIX. Refresh inside the existing PBIX reloads its embedded snapshot. Preserve manual changes separately.
+3. [Checks](verify.py) test totals, uniqueness, quarter eligibility, report packages and visual counts. [GitHub Actions](.github/workflows/verify.yml) runs the build on pushes and pull requests. Screenshots are captures of the supplied Desktop report and require recapture after report changes.
+4. Optional source preparation uses `python src/prepare.py "path/to/HR-Workforce-Analytics"` with the original project folder containing `03_data_engineering/cleanded_data`. This replaces the reduced inputs. The included extract already removes contact fields and aggregates 783,000 attendance rows before distribution.
 
-### Employee Performance
+The numbered directories from the original project remain available for reference. The current eight-page report and its source files live in [dashboards](dashboards).
 
-* Employee performance and goal completion can be tracked individually.
-* Managers can identify high-performing employees for recognition.
-* Low-performing employees can be targeted for training.
+## Project scope
 
----
+The analysis uses simulated records through December 2025. Hiring trends use recorded start dates because the recruitment extract contains IDs only. Pay is an annualized snapshot. Event histories are independent synthetic streams. No claim of real-world savings, employee behavior or causal impact is made.
 
-# 💡 Business Recommendations
+## Report design
 
-### Optimize High-Cost Departments
+Open **People Analytics.pbix** for the redesigned report. The header marks the current page out of eight. The page tabs provide navigation. Select a donut segment or a bar to explore the other visuals on the page. Hover over truncated category labels for details.
 
-Departments with high labor costs but lower profitability should be reviewed to improve operational efficiency.
-
----
-
-### Improve Workforce Allocation
-
-Redistribute workforce resources toward departments generating higher business value.
-
----
-
-### Review Compensation Strategy
-
-Analyze salary differences to ensure fair and competitive employee compensation.
-
----
-
-### Invest in High-Performing Departments
-
-Departments delivering strong revenue and profit should receive additional investment and staffing support.
-
----
-
-### Employee Development
-
-Use employee performance metrics to identify training opportunities and improve overall productivity.
-
----
-
-### Budget Monitoring
-
-Continuously monitor departmental spending to ensure alignment with the annual budget.
-
----
-
-# 📈 Business Questions Answered
-
-* Which department generates the highest revenue?
-* Which department is the most profitable?
-* How much does the organization spend on labor?
-* Which cities have the highest employee concentration?
-* What is the salary distribution across departments?
-* Which employees have completed the most goals?
-* What is the maximum and minimum salary?
-* How is the annual budget being utilized?
-
----
-
-# 🛠 Tools & Technologies
-
-* Power BI Desktop
-* Power Query
-* DAX
-* Data Modeling
-* Excel / CSV Dataset
-
----
-
-# 🚀 Future Improvements
-
-* Add Employee Attrition Analysis
-* Include Gender Diversity Dashboard
-* Workforce Hiring & Exit Trends
-* Monthly Recruitment Analysis
-* Employee Satisfaction & Engagement Metrics
-* Attendance Dashboard
-* Leave Management Analysis
-* Promotion & Career Growth Tracking
-* Predict Employee Attrition using Machine Learning
-* HR Forecasting Dashboard
-* Mobile-Optimized Dashboard Layout
-* Row-Level Security (RLS) for department-specific access
-* Drill-through pages for employee profiles
-* Export-to-PDF and report subscription support
-
----
-
-# 📌 Project Highlights
-
-* Interactive Executive Dashboard
-* Three-Page Navigation Experience
-* Dynamic KPI Cards
-* Cross-Filtering Across Visuals
-* Show/Hide Filter Panel
-* Professional HR Analytics Design
-* Department-Level Performance Analysis
-* Employee-Level Insights
-* Business-Oriented Recommendations
-* Actionable Workforce Intelligence
-
----
-
-## 📷 Dashboard Preview
-<img width="1124" height="633" alt="Screenshot 2026-08-04 225306" src="https://github.com/user-attachments/assets/78a83d25-645d-4bf4-93e0-c4c993b7768b" />
-
-> Executive Overview page showcasing KPIs, revenue, profitability, salary analysis, workforce distribution, and employee performance with interactive navigation between report pages.
+All charts, cards, filters and tables use native Power BI visuals. Titles, icons and page indicators are in the [page artwork](dashboards/art). The optional [drawing script](dashboards/draw_pages.py) rebuilds that artwork on Windows with Pillow and Segoe UI. Run it before the template builder if you change the header text. If Desktop reports an evaluation error on first import of the template, close the prompt and use Refresh. The PBIX includes the loaded data.

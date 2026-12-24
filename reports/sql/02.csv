@@ -1,0 +1,19 @@
+city,gender,people,share_pct
+Bengaluru,Male,732,50.87
+Bengaluru,Female,675,46.91
+Bengaluru,Non-binary,32,2.22
+Chennai,Male,798,51.29
+Chennai,Female,734,47.17
+Chennai,Non-binary,24,1.54
+Gurugram/Delhi NCR,Male,805,52.48
+Gurugram/Delhi NCR,Female,705,45.96
+Gurugram/Delhi NCR,Non-binary,24,1.56
+Hyderabad,Male,784,50.74
+Hyderabad,Female,733,47.44
+Hyderabad,Non-binary,28,1.81
+Mumbai,Male,800,52.42
+Mumbai,Female,697,45.67
+Mumbai,Non-binary,29,1.9
+Pune,Male,748,50.0
+Pune,Female,717,47.93
+Pune,Non-binary,31,2.07

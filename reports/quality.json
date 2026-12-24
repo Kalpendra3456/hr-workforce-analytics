@@ -1,0 +1,21 @@
+{
+  "attendance": 1305,
+  "employees_india": 10000,
+  "exit_records": 750,
+  "leave_records": 10000,
+  "performance_reviews": 6000,
+  "promotions": 2500,
+  "salary_history": 7000,
+  "training_programs": 100,
+  "training_records": 8000,
+  "roster": 9096,
+  "departures": 654,
+  "presence": 60,
+  "development": 24,
+  "validation": 12,
+  "hiring_trend": 10,
+  "city_pay": 6,
+  "training_mix": 4,
+  "future_hires_excluded": 904,
+  "repeat_exit_rows_excluded": 96
+}

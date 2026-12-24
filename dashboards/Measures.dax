@@ -1,0 +1,152 @@
+// Roster
+People = COUNTROWS(Roster)
+
+// Roster
+Active staff = CALCULATE([People],KEEPFILTERS(Roster[Status]="Active"))+0
+
+// Roster
+Active share = DIVIDE([Active staff],[People])
+
+// Roster
+Resigned = CALCULATE([People],KEEPFILTERS(Roster[Status]="Resigned"))+0
+
+// Roster
+Terminated = CALCULATE([People],KEEPFILTERS(Roster[Status]="Terminated"))+0
+
+// Roster
+Remote share = DIVIDE(CALCULATE([People],KEEPFILTERS(Roster[Work mode]="Remote"))+0,[People])
+
+// Roster
+Hybrid share = DIVIDE(CALCULATE([People],KEEPFILTERS(Roster[Work mode]="Hybrid"))+0,[People])
+
+// Roster
+Women share = DIVIDE(CALCULATE([People],KEEPFILTERS(Roster[Gender]="Female"))+0,[People])
+
+// Roster
+Full time share = DIVIDE(CALCULATE([People],KEEPFILTERS(Roster[Contract]="Full-Time"))+0,[People])
+
+// Roster
+Active pay Cr = CALCULATE(SUM(Roster[INR]),Roster[Status]="Active")/10000000
+
+// Roster
+Mean pay L = CALCULATE(AVERAGE(Roster[INR]),Roster[Status]="Active")/100000
+
+// Roster
+Median pay L = CALCULATE(MEDIAN(Roster[INR]),Roster[Status]="Active")/100000
+
+// Roster
+P90 pay L = CALCULATE(PERCENTILE.INC(Roster[INR],0.9),Roster[Status]="Active")/100000
+
+// Roster
+Recorded hires = [People]
+
+// Roster
+Cities = DISTINCTCOUNT(Roster[City])
+
+// Roster
+Departments = DISTINCTCOUNT(Roster[Department])
+
+// Departures
+First exits = COUNTROWS(Departures)
+
+// Departures
+Resignations = CALCULATE([First exits],KEEPFILTERS(Departures[Exit type]="Resignation"))+0
+
+// Departures
+Resignation mix = DIVIDE([Resignations],[First exits])
+
+// Departures
+Notice days = AVERAGE(Departures[Notice])
+
+// Departures
+Short notice = CALCULATE([First exits],Departures[Notice]<30)+0
+
+// Presence
+Staff days = SUM(Presence[Scheduled])
+
+// Presence
+Absent days = SUM(Presence[Absent])
+
+// Presence
+Leave days = SUM(Presence[Leave])
+
+// Presence
+Days worked = [Staff days]-[Absent days]-[Leave days]
+
+// Presence
+Attendance rate = DIVIDE([Days worked],[Staff days])
+
+// Presence
+Absence rate = DIVIDE([Absent days],[Staff days])
+
+// Presence
+Remote days = SUM(Presence[WFH])
+
+// Presence
+Overtime hours = SUM(Presence[Extra])
+
+// Presence
+Hours per day = DIVIDE(SUM(Presence[Hours]),[Days worked])
+
+// Development
+Reviews = SUM(Development[Review count])
+
+// Development
+Mean rating = DIVIDE(SUM(Development[Points]),[Reviews])
+
+// Development
+Promotions = SUM(Development[Moves])
+
+// Development
+Mean raise = DIVIDE(SUM(Development[Raises]),[Promotions])/100
+
+// Development
+Enrollments = SUM(Development[Enrolled])
+
+// Development
+Completion = DIVIDE(SUM(Development[Finished]),[Enrollments])
+
+// Development
+Course cost L = SUM(Development[Cost])/100000
+
+// Development
+Pay changes = SUM(Development[Adjustments])
+
+// Development
+Mean increment = DIVIDE(SUM(Development[Increments]),[Pay changes])/100
+
+// Development
+Leave approval = DIVIDE(SUM(Development[Approved]),SUM(Development[Requests]))
+
+// Validation
+Tree AUC = CALCULATE(AVERAGE(Validation[AUC]),Validation[Model]="Boosted trees")
+
+// Validation
+Logistic AUC = CALCULATE(AVERAGE(Validation[AUC]),Validation[Model]="Logistic")
+
+// Validation
+Base Brier = CALCULATE(AVERAGE(Validation[Error score]),Validation[Model]="Prior rate")
+
+// Validation
+Tree Brier = CALCULATE(AVERAGE(Validation[Error score]),Validation[Model]="Boosted trees")
+
+// Validation
+ROC AUC = AVERAGE(Validation[AUC])
+
+// Validation
+Brier score = AVERAGE(Validation[Error score])
+
+// Validation
+Avg precision = AVERAGE(Validation[AP])
+
+// Validation
+Observed rate = AVERAGE(Validation[Actual])
+
+// Validation
+Forecast rate = AVERAGE(Validation[Predicted])
+
+// Validation
+Risk set = AVERAGE(Validation[Eligible])
+
+// Validation
+Exit count = AVERAGE(Validation[Observed])
