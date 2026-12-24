@@ -1,3 +1,5 @@
+Legacy design only. The current report uses five independent tables. See ../README.md#power-bi-data-model and ../docs/data-dictionary.md.
+
                                       departments
                                    +----------------+
                                    | department_id PK|

@@ -1,3 +1,5 @@
+> **Legacy design.** See the [current Power BI model](../README.md#power-bi-data-model) and [data dictionary](../docs/data-dictionary.md) for the implemented tables. Roster and activity IDs cannot be joined.
+
 # Database Relationships
 
 ## Overview

@@ -69,7 +69,11 @@ Select a quarter to compare ranking quality and probability error against a hist
 
 ![Out-of-time performance of logistic regression and gradient boosting](docs/screenshots/08.png)
 
-## Architecture
+<a name="architecture"></a>
+
+## Project architecture
+
+### Data pipeline
 
 ```mermaid
 flowchart TD
@@ -88,6 +92,24 @@ flowchart TD
 ```
 
 [Warehouse SQL](sql/warehouse.sql) uses window functions, ranked exits, monthly aggregation before joins and reconciliation views. [Analysis queries](sql/analysis.sql) export one result per business question into [reports/sql](reports/sql). The [schema](reports/schema.csv) and [quality report](reports/quality.json) are generated with each run.
+
+### Power BI data model
+
+The five tables are independent. Each arrow shows which pages use a table. Slicers affect only their own page.
+
+```mermaid
+flowchart LR
+    R["Roster · one row per eligible employee"] --> A["01 Workforce overview"]
+    R --> B["02 Demographics"]
+    R --> D["04 Compensation"]
+    R --> E["05 Hiring cohorts"]
+    X["Departures · first exit per activity ID"] --> C["03 Exit patterns"]
+    P["Presence · month and weekday"] --> F["06 Attendance and leave"]
+    T["Development · month"] --> G["07 Performance and growth"]
+    V["Validation · quarter and model"] --> H["08 Attrition model audit"]
+```
+
+See the [reporting definitions](docs/data-dictionary.md) and [warehouse fields](reports/schema.csv). The original entity diagram in the numbered folders describes a proposed schema. It does not establish a link between the roster and activity IDs.
 
 ## Reproduce locally
 
